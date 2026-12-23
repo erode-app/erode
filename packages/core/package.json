@@ -68,7 +68,7 @@
   },
   "devDependencies": {
     "@erode-app/eslint-config": "*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/semver": "^7.8.0",
     "@vitest/coverage-v8": "^5.1.0",
     "concurrently": "^10.0.7",
