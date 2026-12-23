@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@erode-app/eslint-config": "*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.0",
     "concurrently": "^10.0.7",
     "eslint": "^10.14.0",
